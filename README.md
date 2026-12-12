@@ -1,12 +1,11 @@
-16-bit ALU Design using Verilog HDL
+# 16-bit ALU Design using Verilog HDL
 
-Project Overview
-
+## Project Overview
 This project focuses on the RTL design and functional verification of a 16-bit Arithmetic Logic Unit (ALU) using Verilog Hardware Description Language (HDL).
 
 The design is developed and simulated using Xilinx Vivado.
 
-Project Specifications
+## Project Specifications
 
 - Data Width: 16-bit
 - Input A: 16-bit
@@ -16,37 +15,38 @@ Project Specifications
 - Carry Flag: 1-bit
 - Zero Flag: 1-bit
 
-Supported Operations
+## Supported Operations
 
-Select| Operation
-000| Addition
-001| Subtraction
-010| Bitwise AND
-011| Bitwise OR
-100| Bitwise XOR
-101| Bitwise NOT A
-110| Logical Shift Left
-111| Logical Shift Right
+| Select | Operation |
+|---|---|
+| 000 | Addition |
+| 001 | Subtraction |
+| 010 | Bitwise AND |
+| 011 | Bitwise OR |
+| 100 | Bitwise XOR |
+| 101 | Bitwise NOT A |
+| 110 | Logical Shift Left |
+| 111 | Logical Shift Right |
 
-Tools Used
+## Tools Used
 
 - Verilog HDL
 - Xilinx Vivado
 - RTL Design
 - Functional Simulation
 
-Verification
+## Verification
 
 The design is verified using a Verilog testbench. Simulation waveforms are used to analyze the ALU outputs for different input combinations.
 
-Future Scope
+## Future Scope
 
 - FPGA Implementation
 - Timing Analysis
 - RTL Optimization
 
-Author
+## Author
 
-Shivam Yadav
+**Shivam Yadav**
 
 B.Tech – Electronics and Communication Engineering
